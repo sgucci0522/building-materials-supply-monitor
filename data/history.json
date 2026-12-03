@@ -1,55 +1,55 @@
 {
   "kubota_chemix": {
     "name": "クボタケミックス",
-    "last_check": "2026-12-03T10:40:22.311230+09:00",
+    "last_check": "2026-12-04T06:22:03.538974+09:00",
     "last_hash": "1956f6d29358",
     "category": "pvc"
   },
   "sekisui_news": {
     "name": "積水化学工業 ニュース",
-    "last_check": "2026-12-03T10:40:24.890784+09:00",
-    "last_hash": "b528be39a90f",
+    "last_check": "2026-12-04T06:22:05.471967+09:00",
+    "last_hash": "4e8cd16060f1",
     "category": "pvc"
   },
   "dic_material": {
     "name": "DICマテリアル",
-    "last_check": "2026-12-03T10:40:27.684633+09:00",
+    "last_check": "2026-12-04T06:22:07.743492+09:00",
     "last_hash": "592a941300f1",
     "category": "frp"
   },
   "sk_kaken": {
     "name": "エスケー化研",
-    "last_check": "2026-12-03T10:40:30.296436+09:00",
+    "last_check": "2026-12-04T06:22:09.966900+09:00",
     "last_hash": "84eec663b5c7",
     "category": "paint"
   },
   "nipponpaint": {
     "name": "日本ペイント",
-    "last_check": "2026-12-03T10:40:32.113238+09:00",
+    "last_check": "2026-12-04T06:22:10.860268+09:00",
     "last_hash": "0bedf381e94d",
     "category": "paint"
   },
   "autochem": {
     "name": "オート化学工業",
-    "last_check": "2026-12-03T10:40:34.192346+09:00",
+    "last_check": "2026-12-04T06:22:12.544589+09:00",
     "last_hash": "0f5cd4fe4f3d",
     "category": "paint"
   },
   "ppfa_statistics": {
     "name": "塩化ビニル管・継手協会 出荷統計",
-    "last_check": "2026-12-03T10:40:35.326902+09:00",
+    "last_check": "2026-12-04T06:22:13.385382+09:00",
     "last_hash": "303c7c8f3f89",
     "category": "industry"
   },
   "craftbank_souken": {
     "name": "クラフトバンク総研 資材値上げ情報",
-    "last_check": "2026-12-03T10:40:36.339668+09:00",
+    "last_check": "2026-12-04T06:22:14.006441+09:00",
     "last_hash": "ea4398b6c09b",
     "category": "industry"
   },
   "nittobo": {
     "name": "日東紡",
-    "last_check": "2026-12-03T10:40:27.132870+09:00",
+    "last_check": "2026-12-04T06:22:07.193585+09:00",
     "last_hash": "013aefe5d84a",
     "category": "frp"
   }
