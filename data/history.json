@@ -1,55 +1,55 @@
 {
   "kubota_chemix": {
     "name": "クボタケミックス",
-    "last_check": "2026-12-16T22:58:42.431299+09:00",
+    "last_check": "2026-12-17T11:04:25.935170+09:00",
     "last_hash": "1956f6d29358",
     "category": "pvc"
   },
   "sekisui_news": {
     "name": "積水化学工業 ニュース",
-    "last_check": "2026-12-16T22:58:45.502706+09:00",
-    "last_hash": "52551a876403",
+    "last_check": "2026-12-17T11:04:28.974732+09:00",
+    "last_hash": "6edae594abbe",
     "category": "pvc"
   },
   "dic_material": {
     "name": "DICマテリアル",
-    "last_check": "2026-12-16T22:58:48.572858+09:00",
+    "last_check": "2026-12-17T11:04:31.826408+09:00",
     "last_hash": "d640b3b1f9b7",
     "category": "frp"
   },
   "sk_kaken": {
     "name": "エスケー化研",
-    "last_check": "2026-12-16T22:58:51.310508+09:00",
+    "last_check": "2026-12-17T11:04:34.064206+09:00",
     "last_hash": "191af7e41d74",
     "category": "paint"
   },
   "nipponpaint": {
     "name": "日本ペイント",
-    "last_check": "2026-12-16T22:58:52.835015+09:00",
+    "last_check": "2026-12-17T11:04:35.673248+09:00",
     "last_hash": "0bedf381e94d",
     "category": "paint"
   },
   "autochem": {
     "name": "オート化学工業",
-    "last_check": "2026-12-16T22:58:54.802232+09:00",
+    "last_check": "2026-12-17T11:04:37.595881+09:00",
     "last_hash": "66893bee2d30",
     "category": "paint"
   },
   "ppfa_statistics": {
     "name": "塩化ビニル管・継手協会 出荷統計",
-    "last_check": "2026-12-16T22:58:55.936422+09:00",
-    "last_hash": "303c7c8f3f89",
+    "last_check": "2026-12-17T11:04:38.619488+09:00",
+    "last_hash": "bdda450f2aca",
     "category": "industry"
   },
   "craftbank_souken": {
     "name": "クラフトバンク総研 資材値上げ情報",
-    "last_check": "2026-12-16T22:58:56.721549+09:00",
+    "last_check": "2026-12-17T11:04:39.303001+09:00",
     "last_hash": "ea4398b6c09b",
     "category": "industry"
   },
   "nittobo": {
     "name": "日東紡",
-    "last_check": "2026-12-16T22:58:48.010646+09:00",
+    "last_check": "2026-12-17T11:04:31.230853+09:00",
     "last_hash": "98f631e938a1",
     "category": "frp"
   }
